@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">LAB5_20206303</string>
+    <string name="error_required">Campo requerido</string>
+    <string name="events_from">Eventos desde %1$s</string>
+    <string name="notification_date">Fecha: %1$s</string>
+    <string name="prev_month">&lt;</string>
+    <string name="next_month">&gt;</string>
+    <string name="channel_annual_name">Eventos anuales</string>
+    <string name="channel_annual_desc">Recordatorios para eventos anuales</string>
+    <string name="channel_once_name">Eventos unicos</string>
+    <string name="channel_once_desc">Recordatorios para eventos unicos</string>
+    <string name="calendar_title">Calendario de eventos</string>
+    <string name="events_default">Eventos programados</string>
+    <string name="event_name_label">Nombre del evento</string>
+    <string name="event_name_placeholder">Ej: Reunion, viaje, examen</string>
+    <string name="date_placeholder">Selecciona una fecha</string>
+    <string name="time_placeholder">Selecciona una hora</string>
+    <string name="legend_once">Evento unico</string>
+    <string name="legend_annual">Evento anual</string>
+    <string name="add_event">Agregar evento</string>
+    <string name="no_events">No hay eventos programados</string>
+
+    <string-array name="periodicity_options">
+        <item>Una vez</item>
+        <item>Anual</item>
+    </string-array>
+
+    <string-array name="notification_lead_options">
+        <item>1 semana antes</item>
+        <item>3 dias antes</item>
+        <item>1 dia antes</item>
+        <item>El mismo dia</item>
+    </string-array>
+</resources>

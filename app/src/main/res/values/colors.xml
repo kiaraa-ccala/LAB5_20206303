@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_start">#FFF6D6</color>
+    <color name="bg_end">#FFFDF3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_muted">#F1F5F6</color>
+    <color name="primary">#F9D648</color>
+    <color name="primary_dark">#D9A700</color>
+    <color name="text_primary">#0B2A5B</color>
+    <color name="text_muted">#3A4B6A</color>
+    <color name="event_once">#6BCB77</color>
+    <color name="event_annual">#6EC6FF</color>
+    <color name="event_selected">#F9D648</color>
+</resources>
